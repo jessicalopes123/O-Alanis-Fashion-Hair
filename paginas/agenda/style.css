@@ -1,0 +1,146 @@
+:root {
+    --fundo: #0a0a0a;
+    --rosa: #e6b7b4;
+    --rosa-claro: #f1c8c5;
+    --texto: #ffffff;
+    --caixa: #1a1a1a;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: var(--fundo);
+    color: var(--texto);
+}
+
+header {
+    text-align: center;
+    padding: 20px;
+    background-color: var(--caixa);
+    border-bottom: 2px solid var(--rosa);
+}
+
+header .logo {
+    width: 220px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid var(--rosa);
+}
+
+header h1 {
+    margin-top: 10px;
+    color: var(--rosa);
+    font-size: 28px;
+}
+
+main {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+.form-section, .agenda-section, .funcionarios {
+    background-color: var(--caixa);
+    border: 2px solid var(--rosa);
+    border-radius: 15px;
+    padding: 20px;
+    width: 400px;
+    box-shadow: 0 0 15px var(--rosa);
+}
+
+h2 {
+    color: var(--rosa);
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+input, select {
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid var(--rosa-claro);
+    background-color: #2a2a2a;
+    color: var(--texto);
+}
+
+button {
+    padding: 12px;
+    background-color: var(--rosa);
+    border: none;
+    color: var(--fundo);
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: var(--rosa-claro);
+}
+
+.lista-agendamentos {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.agendamento {
+    background-color: #2a2a2a;
+    border: 1px solid var(--rosa-claro);
+    border-radius: 8px;
+    padding: 10px;
+    position: relative;
+}
+
+.agendamento strong {
+    color: var(--rosa);
+}
+
+li {
+    background-color: #2a2a2a;
+    border: 1px solid var(--rosa-claro);
+    border-radius: 8px;
+    padding: 8px;
+    margin-bottom: 5px;
+    position: relative;
+}
+
+.btn {
+    position: absolute;
+    right: 10px;
+    top: 8px;
+    background-color: var(--rosa);
+    border: none;
+    color: var(--fundo);
+    border-radius: 5px;
+    padding: 2px 6px;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: var(--rosa-claro);
+}
+
+@media (max-width: 850px) {
+    main {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .form-section, .agenda-section, .funcionarios {
+        width: 90%;
+    }
+}

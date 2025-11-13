@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Alanis Fashion Hair — Login</title>
+  <link rel="stylesheet" href="../financeiro/financeiro.css">
+</head>
+<body>
+  <main class="wrap center">
+    <div class="card login-card">
+      <img src="logo_1.ico" alt="Logo" class="logo" onerror="this.style.display='none'"/>
+      <h1>Alanis Fashion Hair</h1>
+
+      <div class="form-row">
+        <label for="user-select">Usuário</label>
+        <select id="user-select">
+          <option value="">— selecione —</option>
+          <option value="alanis">Jaqueline (dona)</option>
+          <option value="luiza">Luiza</option>
+          <option value="daniele">Daniele</option>
+          <option value="jessica">Jessica</option>
+        </select>
+      </div>
+
+      <div class="form-row">
+        <label for="password">Senha</label>
+        <input id="password" type="password" placeholder="senha">
+      </div>
+
+      <div class="form-row">
+        <button id="login-btn" class="btn primary">Entrar</button>
+      </div>
+
+      <p id="login-error" class="muted"></p>
+
+      <p class="muted small">Senhas padrão: Jaqueline:1234, Luiza:1111, Daniele:2222, Jessica:3333 — altere em script.js se quiser</p>
+    </div>
+  </main>
+
+  <script src="../financeiro/financeiro.js"></script>
+</body>
+</html>

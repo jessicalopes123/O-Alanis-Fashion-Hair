@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alanis Fashion Hair | Agenda</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <img src="logo.png/foto.jpg" alt="Logo Alanis" class="logo">
+        <h1>Alanis Fashion Hair</h1>
+    </header>
+
+    <main>
+        <section class="funcionarios">
+            <h2>Funcionários</h2>
+            <form id="form-funcionario">
+                <input type="text" id="nome-funcionario" placeholder="Nome do Funcionário" required>
+                <button type="submit">Adicionar Funcionário</button>
+            </form>
+            <ul id="lista-funcionarios"></ul>
+        </section>
+
+        <section class="form-section">
+            <h2>Novo Agendamento</h2>
+            <form id="form-agenda">
+                <input type="text" id="cliente" placeholder="Nome do Cliente" required>
+                <input type="text" id="servico" placeholder="Serviço" required>
+                <input type="date" id="data" required>
+                <input type="time" id="hora" required>
+                <select id="profissional" required>
+                    <option value="">Selecione o Profissional</option>
+                </select>
+                <button type="submit">Adicionar Agendamento</button>
+            </form>
+        </section>
+
+        <section class="agenda-section">
+            <h2>Meus Agendamentos</h2>
+            <div id="lista-agendamentos" class="lista-agendamentos"></div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

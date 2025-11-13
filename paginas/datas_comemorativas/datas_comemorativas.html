@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alanis - Painel de Datas</title>
+  <link rel="stylesheet" href="../datas_comemorativas/comemorativas.css">
+</head>
+
+    <link rel="icon" type="image/x-icon" href="logo.png">
+
+<body>
+  <header>
+    <h1>Alanis Fashion Hair</h1>
+    <p>Gerencie datas especiais e aniversários das clientes ✨</p>
+  </header>
+
+  <section class="notificacao" id="notificacao"></section>
+
+  <main>
+    <h2>📅 Datas Comemorativas</h2>
+    <ul class="lista-datas" id="datasFixas"></ul>
+
+    <h2>🎂 Aniversários de Clientes</h2>
+    <form id="formAniversario">
+      <input type="text" id="nome" placeholder="Nome da cliente" required>
+      <input type="date" id="data" required>
+      <button type="submit">Salvar Aniversário</button>
+    </form>
+
+    <ul class="lista-datas" id="listaAniversarios"></ul>
+  </main>
+
+  <script src="../datas_comemorativas/data_comemorativas.js"></script>
+</body>
+</html>
